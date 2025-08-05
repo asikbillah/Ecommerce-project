@@ -7,6 +7,7 @@ const Shop = () => {
         <Container>
             <div>
                 <BreadCrumb />
+                
             </div>
 
         </Container>
